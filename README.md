@@ -41,7 +41,7 @@ git clone https://github.com/elyatasidjawa/Kelompok_08_Perbandingan_OCR_Tanggal_
 ### 5. Install dependensi yang dibutuhkan melalui terminal VS Code
 
 ```bash
-python -m pip install numpy pandas matplotlib opencv-python pytesseract paddleocr
+python -m pip install numpy pandas matplotlib opencv-python pytesseract paddleocr pillow
 ```
 
 Pastikan Tesseract OCR telah terinstal pada perangkat dan dapat diakses oleh Python.
