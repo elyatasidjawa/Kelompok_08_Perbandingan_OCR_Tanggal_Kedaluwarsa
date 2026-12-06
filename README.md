@@ -36,7 +36,17 @@ git clone https://github.com/elyatasidjawa/Kelompok_08_Perbandingan_OCR_Tanggal_
 
 ### 3. Pastikan Python dan ekstensi Jupyter telah terpasang di VS Code
 
-### 4. Unduh dataset dari Google Drive dan letakkan sesuai path yang digunakan pada notebook
+### 4. Unduh dataset dari Google Drive dan susun folder dataset sesuai struktur berikut:
+
+```bash
+data/
+├── train/
+│   ├── images/
+│   └── annotations.json
+└── evaluation/
+    ├── images/
+    └── annotations.json
+```
 
 ### 5. Install dependensi yang dibutuhkan melalui terminal VS Code
 
