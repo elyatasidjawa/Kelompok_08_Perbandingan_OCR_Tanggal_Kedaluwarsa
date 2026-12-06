@@ -22,7 +22,7 @@ Dataset yang telah dipersiapkan untuk eksperimen dapat diunduh melalui Google Dr
 
 Dataset asli dapat diakses melalui sumber berikut:
 
-- [ExpDate Dataset](https://felizang.github.io/expdate/index_dataset.html)
+- [ExpDate Dataset – Official Website](https://felizang.github.io/expdate/index_dataset.html)
 
 ## Panduan Menjalankan
 
